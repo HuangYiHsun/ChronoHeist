@@ -1,0 +1,14 @@
+/build*/
+/cmake-build-*/
+/.vscode/
+/.idea/
+/save/
+/CMakeCache.txt
+/CMakeFiles/
+*.log
+*.tmp
+*.zip
+*.exe
+*.dll
+*.obj
+*.o

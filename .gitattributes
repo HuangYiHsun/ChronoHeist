@@ -1,0 +1,6 @@
+* -text
+*.ttf binary
+*.wav binary
+*.ogg binary
+*.png binary
+demo/** binary
